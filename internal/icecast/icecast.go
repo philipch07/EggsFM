@@ -49,7 +49,7 @@ const (
 	icecastClientBufferSize = 64
 	icecastWarmBytes        = 32 * 1024
 
-	mp3Bitrate    = "128k"
+	mp3Bitrate    = "96k"
 	mp3Channels   = "2"
 	mp3SampleRate = "48000"
 
