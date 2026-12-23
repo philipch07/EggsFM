@@ -223,6 +223,9 @@ func clientIP(r *http.Request) string {
 	if r == nil {
 		return ""
 	}
+	if ip := normalizeIP(r.Header.Get("CF-Connecting-IP")); ip != "" {
+		return ip
+	}
 	if forwarded := r.Header.Get("Forwarded"); forwarded != "" {
 		if ip := parseForwardedFor(forwarded); ip != "" {
 			return ip
